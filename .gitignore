@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .venv/
 venv*/
+11_integrations/data/
+.env
+.token_cache.json
+11_integrations/great_expectations/gx/uncommitted/
+11_integrations/great_expectations/reports/

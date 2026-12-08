@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "572e65f0-fb2e-4699-ba81-20dcdc831d01",
+      "name": "silver"
+    },
+    "batch_definition": {
+      "id": "98c9b726-fac5-40f9-a8e9-6b4945d42c6a",
+      "name": "silver_batch"
+    },
+    "datasource": {
+      "id": "aace2502-b73c-4103-bc57-c1a0bc27b31b",
+      "name": "urban_analytics"
+    }
+  },
+  "id": "b8b976a0-6599-4d88-b5ea-738cbe6ba0c4",
+  "name": "silver_validation",
+  "suite": {
+    "id": "841dd71c-5002-4940-834d-a96320905957",
+    "name": "taxi_trips"
+  }
+}

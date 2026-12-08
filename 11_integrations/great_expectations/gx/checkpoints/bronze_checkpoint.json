@@ -1,0 +1,20 @@
+{
+  "actions": [
+    {
+      "name": "update_data_docs",
+      "site_names": [],
+      "type": "update_data_docs"
+    }
+  ],
+  "id": "9be35a3b-af05-40cc-8dd1-bece6f5258ed",
+  "name": "bronze_checkpoint",
+  "result_format": {
+    "result_format": "SUMMARY"
+  },
+  "validation_definitions": [
+    {
+      "id": "a634279a-efbb-4537-896e-959817bcd4a7",
+      "name": "bronze_validation"
+    }
+  ]
+}

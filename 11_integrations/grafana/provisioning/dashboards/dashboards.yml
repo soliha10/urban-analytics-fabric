@@ -1,0 +1,9 @@
+apiVersion: 1
+
+providers:
+  - name: urban-analytics
+    folder: Urban Analytics
+    type: file
+    allowUiUpdates: true
+    options:
+      path: /var/lib/grafana/dashboards

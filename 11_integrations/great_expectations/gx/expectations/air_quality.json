@@ -1,0 +1,138 @@
+{
+  "expectations": [
+    {
+      "id": "19509a86-f559-4f61-a228-22cfabe30ad2",
+      "kwargs": {
+        "min_value": 1
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_row_count_to_be_between"
+    },
+    {
+      "id": "0a16cd7b-5c32-47b0-b38d-dec5262596f2",
+      "kwargs": {
+        "column": "sensor_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "d9da6cf0-41ff-4092-a5b4-40891b768865",
+      "kwargs": {
+        "column": "measured_at"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "5a5fb39f-0c07-483e-a821-fc2942b01d3b",
+      "kwargs": {
+        "column": "value"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "0656ddc5-e7bd-4b91-8476-e63c40a87f38",
+      "kwargs": {
+        "column": "borough"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "cbd4cdec-bac6-463d-a1e5-2f7e79730903",
+      "kwargs": {
+        "column": "parameter",
+        "value_set": [
+          "pm25",
+          "no2",
+          "o3"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    },
+    {
+      "id": "526ae2ea-c195-422c-b42f-3216eabf32e6",
+      "kwargs": {
+        "column": "units",
+        "value_set": [
+          "\u00b5g/m\u00b3",
+          "ppb"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    },
+    {
+      "id": "6359a7be-6bbf-4de7-90db-9a18cd17973a",
+      "kwargs": {
+        "column": "value",
+        "max_value": 500.0,
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "c4c30c31-f58e-4c85-b062-0950b91a68e6",
+      "kwargs": {
+        "column": "latitude",
+        "max_value": 40.92,
+        "min_value": 40.49
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "9f2f75df-f4f0-42a3-bcc4-85151c048bdd",
+      "kwargs": {
+        "column": "longitude",
+        "max_value": -73.7,
+        "min_value": -74.26
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "ba79a195-c5d1-4bf0-b6a3-4b5bfd1f7c33",
+      "kwargs": {
+        "column_list": [
+          "sensor_id",
+          "measured_at"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_compound_columns_to_be_unique"
+    },
+    {
+      "id": "63b1096f-3922-4a66-a243-c2a95dbc3ea8",
+      "kwargs": {
+        "column": "value",
+        "max_value": 60.0,
+        "min_value": 1.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    }
+  ],
+  "id": "881929d1-7c46-43a8-b316-c3d8beb79f04",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "air_quality",
+  "notes": null
+}
