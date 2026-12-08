@@ -49,7 +49,8 @@ data_coursework/
 ├── 07_analytics/                        nb_insights, Power BI measures, report layout, RLS
 ├── 08_docs/                             data dictionary, lineage, governance, project overview
 ├── 09_notebooks_ipynb/                  generated .ipynb files for Fabric import
-└── 10_tools/                            py_to_ipynb converter, local smoke test, requirements
+├── 10_tools/                            py_to_ipynb converter, local smoke test, requirements
+└── 11_integrations/                     Great Expectations + Telegram bot, Grafana + TimescaleDB
 ```
 
 ## Code conventions

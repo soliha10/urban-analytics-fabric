@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "8daeeb0e-189a-4f0f-a102-861bb4e22355",
+      "name": "air"
+    },
+    "batch_definition": {
+      "id": "f7a05c7e-f74e-40e4-9d77-102e9242cb61",
+      "name": "air_batch"
+    },
+    "datasource": {
+      "id": "aace2502-b73c-4103-bc57-c1a0bc27b31b",
+      "name": "urban_analytics"
+    }
+  },
+  "id": "a401bdf1-d1a9-4dab-a248-f6124b2dbeef",
+  "name": "air_validation",
+  "suite": {
+    "id": "881929d1-7c46-43a8-b316-c3d8beb79f04",
+    "name": "air_quality"
+  }
+}

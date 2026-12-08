@@ -1,0 +1,20 @@
+{
+  "actions": [
+    {
+      "name": "update_data_docs",
+      "site_names": [],
+      "type": "update_data_docs"
+    }
+  ],
+  "id": "1415319d-d275-4f2c-a12d-62ade9a35966",
+  "name": "air_checkpoint",
+  "result_format": {
+    "result_format": "SUMMARY"
+  },
+  "validation_definitions": [
+    {
+      "id": "a401bdf1-d1a9-4dab-a248-f6124b2dbeef",
+      "name": "air_validation"
+    }
+  ]
+}

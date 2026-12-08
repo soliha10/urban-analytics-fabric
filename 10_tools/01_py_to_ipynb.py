@@ -18,6 +18,7 @@ NOTEBOOK_SOURCES = {
     "nb_semantic_model": "07_analytics/06_nb_semantic_model.py",
     "nb_report_builder": "07_analytics/07_nb_report_builder.py",
     "nb_public_model": "07_analytics/08_nb_public_model.py",
+    "nb_export_integrations": "07_analytics/09_nb_export_integrations.py",
 }
 
 FABRIC_METADATA = {
